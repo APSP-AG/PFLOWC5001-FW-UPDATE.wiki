@@ -23,12 +23,9 @@ This guide covers the initial setup for a firmware update for PFLOW5001/PFLOWC50
 
 ## 1. Preparation
 
-  Before starting the process, you need to download the necessary files from this repository.
+  Before starting the process, you need to download the necessary files from the link you have received.
   
-  ### 1.1 Download Files from GitHub
-  
-  - Click on the green `Code` button. It is usually located near the top right of the page.
-  - In the dropdown, click `Download ZIP`.
+  ### 1.1 Extract Files from ZIP archive
   - Once the ZIP file is downloaded, extract it. You should now have access to the Angst+Pfister Test Studio software, firmware file, manuals for the software, firmware upgrade process, and USB adapters, as well as the datasheet for PFLOW5001 sensor.
   
   ### 1.2 Determine appropriate USB adapter
